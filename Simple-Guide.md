@@ -24,7 +24,7 @@ Untuk memodelkan relasi yang ada diantara tabel-table seperti one-to-one, one-to
 public function getWriter()
 {
     // Asumsikan class ini (this) memiliki attribute writer_id yang menjadi relasi ke model Writer
-    // atrribute id-nya. Jadi untuk mendapatkan model Writer dari class ini tinggal $book->writer 
+    // pada atrribute id-nya. Jadi untuk mendapatkan model Writer dari class ini hanya $book->writer 
     // (asumsikan $book adalah object dari class ini).
     return $this->hasOne(Writer::className(), ['id', 'writer_id']);
 }
