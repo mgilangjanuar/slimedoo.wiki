@@ -55,7 +55,7 @@ public function getWriters()
 
 # Rule Attribute
 
-Pada class model juga dapat melakukan validasi attribute pada client side.
+Pada class model juga dapat melakukan validasi attribute pada client side. Untuk dokumentasi lebih lanjut mengenai ini dapat dilihat di [verifyjs.com](http://verifyjs.com/).
 
 ```
 public function rules()
