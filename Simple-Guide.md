@@ -48,7 +48,7 @@ public function getWriters()
 {
     // Perlu diperhatikan bahwa table pivot tidak perlu dibuat model. Untuk mendapatkan relasi many to many
     // dari tabel pivot hanya perlu menambahkan nama table pada method hasMany(). Dan susunan dari array pada
-    // parameter kedua adalah _[tablename, fromattribute, toattribute]_.
+    // parameter kedua adalah [table_name, from_attribute, to_attribute].
     return $this->hasMany(Writer::className(), ['book_writer', 'book_id', 'writer_id']);
 }
 ```
