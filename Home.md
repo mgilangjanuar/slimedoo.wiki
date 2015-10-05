@@ -1,6 +1,6 @@
 # Model
 
-Setiap model yang akan dibuat merepresentasikan table yang ada di database. Misalnya dalam database terdapat table book dengan attribute id, title, writer. Model yang akan dibuat di _app/models/Book.php_ kira-kira akan seperti ini:
+Setiap model yang akan dibuat merepresentasikan tabel yang ada di database. Misalnya dalam database terdapat tabel book dengan attribute id, title, writer. Model yang akan dibuat di _app/models/Book.php_ kira-kira akan seperti ini:
 
 ```
 <?php 
@@ -16,7 +16,7 @@ class Book extends \BaseModel
 
 # Model Relation
 
-Untuk memodelkan relasi yang ada diantara tabel-table seperti one-to-one, one-to-many, dan many-to-many. BaseModel SliMedoo memiliki hasone dan hasmany (tanpa tabel pivot dan dengan table pivot) method.
+Untuk memodelkan relasi yang ada diantara tabel-tabel seperti one-to-one, one-to-many, dan many-to-many. BaseModel SliMedoo memiliki hasone dan hasmany (tanpa tabel pivot dan dengan tabel pivot) method.
 
 ### Has One
 
